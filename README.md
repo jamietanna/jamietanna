@@ -19,9 +19,9 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_Giving access to our DMs should require a two-party consent_](https://www.jvt.me/posts/2026/11/28/ai-dms/?utm_campaign=github-jamietanna)
 - [_Working around No artifacts named "github-pages" were found for this workflow run. in GitHub Actions_](https://www.jvt.me/posts/2026/11/25/github-pages-artifacts-bug/?utm_campaign=github-jamietanna)
 - [_Determining the size of the .git for a GitHub repo, without cloning it_](https://www.jvt.me/posts/2026/11/24/github-repo-size/?utm_campaign=github-jamietanna)
-- [_Using Renovate to update Amazon Bedrock model names_](https://www.jvt.me/posts/2026/11/23/renovate-bedrock-models/?utm_campaign=github-jamietanna)
 
 ---
 
