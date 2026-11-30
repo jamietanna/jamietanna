@@ -19,31 +19,31 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_Lessons learned tying repo ownership to teams_](https://www.jvt.me/posts/2026/11/30/teams/?utm_campaign=github-jamietanna)
 - [_The employees yearn for transparency_](https://www.jvt.me/posts/2026/11/30/transparency/?utm_campaign=github-jamietanna)
 - [_Port-forwarding to your Android device with adb_](https://www.jvt.me/posts/2026/11/29/adb-port-forward/?utm_campaign=github-jamietanna)
-- [_Debugging Android phones over Wi-Fi_](https://www.jvt.me/posts/2026/11/29/adb-wifi/?utm_campaign=github-jamietanna)
 
 ---
 
 I blog as a form of documentation, as noted in my post [Blogumentation - Writing Blog Posts as a Method of Documentation](https://www.jvt.me/posts/2017/06/25/blogumentation/?utm_campaign=github-jamietanna):
 
 
+- [_Lessons learned tying repo ownership to teams_](https://www.jvt.me/posts/2026/11/30/teams/?utm_campaign=github-jamietanna)
 - [_Port-forwarding to your Android device with adb_](https://www.jvt.me/posts/2026/11/29/adb-port-forward/?utm_campaign=github-jamietanna)
 - [_Debugging Android phones over Wi-Fi_](https://www.jvt.me/posts/2026/11/29/adb-wifi/?utm_campaign=github-jamietanna)
 - [_Working around No artifacts named "github-pages" were found for this workflow run. in GitHub Actions_](https://www.jvt.me/posts/2026/11/25/github-pages-artifacts-bug/?utm_campaign=github-jamietanna)
 - [_Determining the size of the .git for a GitHub repo, without cloning it_](https://www.jvt.me/posts/2026/11/24/github-repo-size/?utm_campaign=github-jamietanna)
-- [_Using Renovate to update Amazon Bedrock model names_](https://www.jvt.me/posts/2026/11/23/renovate-bedrock-models/?utm_campaign=github-jamietanna)
 
 ---
 
 I track articles and resources that I recommend I/others read [as bookmarks on my site](https://www.jvt.me/kind/bookmarks/?utm_campaign=github-jamietanna), the latest of which are:
 
 
+- [_The Contributor Pledge_](https://nesbitt.io/2026/11/30/the-contributor-pledge.html?utm_campaign=github-jamietanna)
 - [_Assume People Are Not Interested in Your Blog Post_](https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/?utm_campaign=github-jamietanna)
 - [_"I can tell you wrote this yourself"_](https://em-online.bearblog.dev/i-can-tell-you-wrote-this-yourself/?utm_campaign=github-jamietanna)
 - [_All AI-generated code should be Open Source_](https://jakub.jankiewicz.org/blog/ai-code-open-source/?utm_campaign=github-jamietanna)
 - [_The Gift of It's Your Problem Now_](https://apenwarr.ca/log/20211229-the-gift-of-its-your-problem-now?utm_campaign=github-jamietanna)
-- [_Suffering as a Feature_](https://blog.codinghorror.com/suffering-as-a-feature/?utm_campaign=github-jamietanna)
 
 ---
 
