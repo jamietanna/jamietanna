@@ -19,9 +19,9 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_The employees yearn for transparency_](https://www.jvt.me/posts/2026/11/30/transparency/?utm_campaign=github-jamietanna)
 - [_Port-forwarding to your Android device with adb_](https://www.jvt.me/posts/2026/11/29/adb-port-forward/?utm_campaign=github-jamietanna)
 - [_Debugging Android phones over Wi-Fi_](https://www.jvt.me/posts/2026/11/29/adb-wifi/?utm_campaign=github-jamietanna)
-- [_Giving access to our DMs should require a two-party consent_](https://www.jvt.me/posts/2026/11/28/ai-dms/?utm_campaign=github-jamietanna)
 
 ---
 
