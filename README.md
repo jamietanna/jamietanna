@@ -19,9 +19,9 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_How honest should I be with that 'anonymous' survey?_](https://www.jvt.me/posts/2026/12/03/employee-surveys/?utm_campaign=github-jamietanna)
 - [_Lessons learned tying repo ownership to teams_](https://www.jvt.me/posts/2026/11/30/teams/?utm_campaign=github-jamietanna)
 - [_The employees yearn for transparency_](https://www.jvt.me/posts/2026/11/30/transparency/?utm_campaign=github-jamietanna)
-- [_Port-forwarding to your Android device with adb_](https://www.jvt.me/posts/2026/11/29/adb-port-forward/?utm_campaign=github-jamietanna)
 
 ---
 
