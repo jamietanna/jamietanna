@@ -19,31 +19,31 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_Who does this GPG/PGP key belong to?_](https://www.jvt.me/posts/2026/12/08/gpg-who-dis/?utm_campaign=github-jamietanna)
 - [_Who does this GitHub token belong to, and what access does it have?_](https://www.jvt.me/posts/2026/12/07/github-token-credentials/?utm_campaign=github-jamietanna)
 - [_Reader Mail: 'Hi Jamie, I loved your blog post! Please buy my thing'_](https://www.jvt.me/posts/2026/12/06/spam-emails/?utm_campaign=github-jamietanna)
-- [_I'm on Fallthrough: These Go to 101_](https://www.jvt.me/posts/2026/12/05/fallthrough-100/?utm_campaign=github-jamietanna)
 
 ---
 
 I blog as a form of documentation, as noted in my post [Blogumentation - Writing Blog Posts as a Method of Documentation](https://www.jvt.me/posts/2017/06/25/blogumentation/?utm_campaign=github-jamietanna):
 
 
+- [_Who does this GPG/PGP key belong to?_](https://www.jvt.me/posts/2026/12/08/gpg-who-dis/?utm_campaign=github-jamietanna)
 - [_Who does this GitHub token belong to, and what access does it have?_](https://www.jvt.me/posts/2026/12/07/github-token-credentials/?utm_campaign=github-jamietanna)
 - [_Lessons learned tying repo ownership to teams_](https://www.jvt.me/posts/2026/11/30/teams/?utm_campaign=github-jamietanna)
 - [_Port-forwarding to your Android device with adb_](https://www.jvt.me/posts/2026/11/29/adb-port-forward/?utm_campaign=github-jamietanna)
 - [_Debugging Android phones over Wi-Fi_](https://www.jvt.me/posts/2026/11/29/adb-wifi/?utm_campaign=github-jamietanna)
-- [_Working around No artifacts named "github-pages" were found for this workflow run. in GitHub Actions_](https://www.jvt.me/posts/2026/11/25/github-pages-artifacts-bug/?utm_campaign=github-jamietanna)
 
 ---
 
 I track articles and resources that I recommend I/others read [as bookmarks on my site](https://www.jvt.me/kind/bookmarks/?utm_campaign=github-jamietanna), the latest of which are:
 
 
+- [_How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519_](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys?utm_campaign=github-jamietanna)
 - [_In Defence of Lockfiles_](https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html?utm_campaign=github-jamietanna)
 - [_https://bauer.codes/post/2026/12/post-quantum-github-ssh/_](https://bauer.codes/post/2026/12/post-quantum-github-ssh/?utm_campaign=github-jamietanna)
 - [_The Contributor Pledge_](https://nesbitt.io/2026/11/30/the-contributor-pledge.html?utm_campaign=github-jamietanna)
 - [_Assume People Are Not Interested in Your Blog Post_](https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/?utm_campaign=github-jamietanna)
-- [_"I can tell you wrote this yourself"_](https://em-online.bearblog.dev/i-can-tell-you-wrote-this-yourself/?utm_campaign=github-jamietanna)
 
 ---
 
