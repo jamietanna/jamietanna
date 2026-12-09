@@ -39,11 +39,11 @@ I blog as a form of documentation, as noted in my post [Blogumentation - Writing
 I track articles and resources that I recommend I/others read [as bookmarks on my site](https://www.jvt.me/kind/bookmarks/?utm_campaign=github-jamietanna), the latest of which are:
 
 
+- [_https://news.ycombinator.com/item?id=50808749_](https://news.ycombinator.com/item?id=50808749&utm_campaign=github-jamietanna)
 - [_How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519_](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys?utm_campaign=github-jamietanna)
 - [_In Defence of Lockfiles_](https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html?utm_campaign=github-jamietanna)
 - [_https://bauer.codes/post/2026/12/post-quantum-github-ssh/_](https://bauer.codes/post/2026/12/post-quantum-github-ssh/?utm_campaign=github-jamietanna)
 - [_The Contributor Pledge_](https://nesbitt.io/2026/11/30/the-contributor-pledge.html?utm_campaign=github-jamietanna)
-- [_Assume People Are Not Interested in Your Blog Post_](https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/?utm_campaign=github-jamietanna)
 
 ---
 
