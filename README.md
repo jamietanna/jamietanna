@@ -19,20 +19,20 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_Finding usages of SSH and GPG keys, and their algorithms, on GitHub_](https://www.jvt.me/posts/2026/12/10/github-keys/?utm_campaign=github-jamietanna)
 - [_Who does this GPG/PGP key belong to?_](https://www.jvt.me/posts/2026/12/08/gpg-who-dis/?utm_campaign=github-jamietanna)
 - [_Who does this GitHub token belong to, and what access does it have?_](https://www.jvt.me/posts/2026/12/07/github-token-credentials/?utm_campaign=github-jamietanna)
-- [_Reader Mail: 'Hi Jamie, I loved your blog post! Please buy my thing'_](https://www.jvt.me/posts/2026/12/06/spam-emails/?utm_campaign=github-jamietanna)
 
 ---
 
 I blog as a form of documentation, as noted in my post [Blogumentation - Writing Blog Posts as a Method of Documentation](https://www.jvt.me/posts/2017/06/25/blogumentation/?utm_campaign=github-jamietanna):
 
 
+- [_Finding usages of SSH and GPG keys, and their algorithms, on GitHub_](https://www.jvt.me/posts/2026/12/10/github-keys/?utm_campaign=github-jamietanna)
 - [_Who does this GPG/PGP key belong to?_](https://www.jvt.me/posts/2026/12/08/gpg-who-dis/?utm_campaign=github-jamietanna)
 - [_Who does this GitHub token belong to, and what access does it have?_](https://www.jvt.me/posts/2026/12/07/github-token-credentials/?utm_campaign=github-jamietanna)
 - [_Lessons learned tying repo ownership to teams_](https://www.jvt.me/posts/2026/11/30/teams/?utm_campaign=github-jamietanna)
 - [_Port-forwarding to your Android device with adb_](https://www.jvt.me/posts/2026/11/29/adb-port-forward/?utm_campaign=github-jamietanna)
-- [_Debugging Android phones over Wi-Fi_](https://www.jvt.me/posts/2026/11/29/adb-wifi/?utm_campaign=github-jamietanna)
 
 ---
 
