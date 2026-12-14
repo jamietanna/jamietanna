@@ -19,9 +19,9 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_In-browser image cropping with Croppr_](https://www.jvt.me/posts/2026/12/14/croppr/?utm_campaign=github-jamietanna)
 - [_Gotchas with revoking GPG keys on GitHub_](https://www.jvt.me/posts/2026/12/11/github-gpg-revoke-gotcha/?utm_campaign=github-jamietanna)
 - [_Finding usages of SSH and GPG keys, and their algorithms, on GitLab_](https://www.jvt.me/posts/2026/12/10/gitlab-keys/?utm_campaign=github-jamietanna)
-- [_Finding usages of SSH and GPG keys, and their algorithms, on GitHub_](https://www.jvt.me/posts/2026/12/10/github-keys/?utm_campaign=github-jamietanna)
 
 ---
 
