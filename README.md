@@ -19,20 +19,20 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_Encoding/decoding text for a JSON string on the command-line (with Ruby)_](https://www.jvt.me/posts/2026/12/15/json-string-ruby/?utm_campaign=github-jamietanna)
 - [_Using Renovate to update LinkedIn-Version headers_](https://www.jvt.me/posts/2026/12/15/renovate-linkedin-version/?utm_campaign=github-jamietanna)
 - [_How I cross-post my blog posts to LinkedIn_](https://www.jvt.me/posts/2026/12/14/linkedin-syndication/?utm_campaign=github-jamietanna)
-- [_In-browser image cropping with Croppr_](https://www.jvt.me/posts/2026/12/14/croppr/?utm_campaign=github-jamietanna)
 
 ---
 
 I blog as a form of documentation, as noted in my post [Blogumentation - Writing Blog Posts as a Method of Documentation](https://www.jvt.me/posts/2017/06/25/blogumentation/?utm_campaign=github-jamietanna):
 
 
+- [_Encoding/decoding text for a JSON string on the command-line (with Ruby)_](https://www.jvt.me/posts/2026/12/15/json-string-ruby/?utm_campaign=github-jamietanna)
 - [_Using Renovate to update LinkedIn-Version headers_](https://www.jvt.me/posts/2026/12/15/renovate-linkedin-version/?utm_campaign=github-jamietanna)
 - [_How I cross-post my blog posts to LinkedIn_](https://www.jvt.me/posts/2026/12/14/linkedin-syndication/?utm_campaign=github-jamietanna)
 - [_Gotchas with revoking GPG keys on GitHub_](https://www.jvt.me/posts/2026/12/11/github-gpg-revoke-gotcha/?utm_campaign=github-jamietanna)
 - [_Finding usages of SSH and GPG keys, and their algorithms, on GitLab_](https://www.jvt.me/posts/2026/12/10/gitlab-keys/?utm_campaign=github-jamietanna)
-- [_Finding usages of SSH and GPG keys, and their algorithms, on GitHub_](https://www.jvt.me/posts/2026/12/10/github-keys/?utm_campaign=github-jamietanna)
 
 ---
 
