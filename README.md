@@ -19,20 +19,20 @@ You may also know me for being very public with [sharing my salary history publi
 I write a fair bit on my blog:
 
 
+- [_Ensuring Git formats files before they're committed, without pre-commit hooks_](https://www.jvt.me/posts/2026/12/24/git-format/?utm_campaign=github-jamietanna)
 - [_Do I actually not want AI companies training on my content?_](https://www.jvt.me/posts/2026/12/22/ai-training/?utm_campaign=github-jamietanna)
 - [_Upgrading/regenerating your OpenSSH host keys_](https://www.jvt.me/posts/2026/12/17/sshd-host-keys/?utm_campaign=github-jamietanna)
-- [_Encoding/decoding text for a JSON string on the command-line (with Ruby)_](https://www.jvt.me/posts/2026/12/15/json-string-ruby/?utm_campaign=github-jamietanna)
 
 ---
 
 I blog as a form of documentation, as noted in my post [Blogumentation - Writing Blog Posts as a Method of Documentation](https://www.jvt.me/posts/2017/06/25/blogumentation/?utm_campaign=github-jamietanna):
 
 
+- [_Ensuring Git formats files before they're committed, without pre-commit hooks_](https://www.jvt.me/posts/2026/12/24/git-format/?utm_campaign=github-jamietanna)
 - [_Upgrading/regenerating your OpenSSH host keys_](https://www.jvt.me/posts/2026/12/17/sshd-host-keys/?utm_campaign=github-jamietanna)
 - [_Encoding/decoding text for a JSON string on the command-line (with Ruby)_](https://www.jvt.me/posts/2026/12/15/json-string-ruby/?utm_campaign=github-jamietanna)
 - [_Using Renovate to update LinkedIn-Version headers_](https://www.jvt.me/posts/2026/12/15/renovate-linkedin-version/?utm_campaign=github-jamietanna)
 - [_How I cross-post my blog posts to LinkedIn_](https://www.jvt.me/posts/2026/12/14/linkedin-syndication/?utm_campaign=github-jamietanna)
-- [_Gotchas with revoking GPG keys on GitHub_](https://www.jvt.me/posts/2026/12/11/github-gpg-revoke-gotcha/?utm_campaign=github-jamietanna)
 
 ---
 
